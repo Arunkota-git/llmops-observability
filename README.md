@@ -1,5 +1,7 @@
 # llmops-observability
 
+**Live demo:** https://llmops-observability.onrender.com (interactive API docs: https://llmops-observability.onrender.com/docs)
+
 **Answer "why was that answer wrong, and what did it cost?" in seconds.**
 OpenTelemetry spans on `gen_ai.*` semantic conventions, Prometheus metrics with a bounded label
 set, per-call cost accounting, a two-tier semantic cache, and versioned prompts with
